@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "vue-tsc --noEmit"
+    "typecheck": "vue-tsc --noEmit",
+    "test:review": "esbuild scripts/review-e2e.ts --bundle --platform=node --format=esm --tsconfig=tsconfig.json --outfile=node_modules/.cache/review-e2e.mjs && node node_modules/.cache/review-e2e.mjs",
+    "test:review-edge": "esbuild scripts/review-edge.ts --bundle --platform=node --format=esm --tsconfig=tsconfig.json --outfile=node_modules/.cache/review-edge.mjs && node node_modules/.cache/review-edge.mjs"
   },
   "dependencies": {
     "vue": "^3.4.21",

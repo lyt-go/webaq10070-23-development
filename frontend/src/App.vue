@@ -57,6 +57,7 @@ const navGroups: NavGroup[] = [
     label: '安全审计',
     children: [
       { label: '许可证审计', path: '/license' },
+      { label: '许可复核（部署依据）', path: '/license-review' },
       { label: '漏洞记录', path: '/vuln' },
       { label: '补丁管理', path: '/patch' },
       { label: '密钥扫描', path: '/secrets' },
